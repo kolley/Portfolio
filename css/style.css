@@ -34,9 +34,14 @@ ul
     list-style: none;
 }
 
+.hidden 
+{
+display: none;
+}
+
 .section
 {
-    background: var(--text-black-900);
+    background: var(--text-black-50);
     min-height: 100vh;
     display: block;
     position: fixed;
@@ -58,6 +63,7 @@ ul
 {
     max-width: 1100px;
     width: 100%;  
+    margin-top: 200px;
 }
 .row
 {
@@ -68,6 +74,26 @@ ul
     position : relative;
 
 }
+/* transition du boutton */
+.btn:hover {
+    background: var(--black-900);
+    color: var(--skin-color);
+}
+
+.btn 
+{
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 30px;     
+    color: white;
+    border-radius: 40px;
+    display: inline-block;
+    white-space: nowrap;
+    border: none;
+    background: var(--skin-color);
+    transition: all 0.3s ease;
+}
+
 
 /* aside */
 .aside
@@ -226,6 +252,37 @@ justify-content: center;
     flex: 0 0 60% ;
     max-width: 60%;
 }
+
+.Hello
+{
+    font-size: 28px;  
+    margin: 15px 0;
+}
+
+.Hello span
+{
+    font-family: 'Clicker Script', cursive; /* Police manuscrite */
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--skin-color);
+}
+
+.My-Profession 
+{
+    font-size: 30px;
+    margin: 15px 0;
+}
+.typing
+{
+    color: var(--skin-color);
+}
+.home-info p
+{
+    margin-bottom: 70px;
+    font-size: 20px;
+    color: var(--text-black-700);
+}
+
 .Home .home-img
 {
     flex: 0 0 40% ;
@@ -233,6 +290,30 @@ justify-content: center;
     text-align: center;
     position: relative;
     
+}
+.home-img::after
+{
+    content:'';
+    position: absolute;
+    height: 80px;
+    border-bottom: 10px solid var(--skin-color);
+    border-right: 10px solid var(--skin-color);
+    width: 80px;
+    right: 20px;
+    bottom: -20px;
+
+}
+.home-img::before
+{
+    content:'';
+    position: absolute;
+    height: 80px;
+    border-top: 10px solid var(--skin-color);
+    border-left: 10px solid var(--skin-color);
+    width: 80px;
+    left: 20px;
+    top: -20px;
+
 }
 
 .Home .home-img img
